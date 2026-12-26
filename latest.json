@@ -20,9 +20,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261225.json",
- "bytes": 56484,
- "sha256": "30a675b04d5d91788a5ef4f0c01182b117c8ef0d6b61959233986feee9dddba7",
- "published_at": "2026-12-26T03:58:43.633501+00:00",
+ "bytes": 133817,
+ "sha256": "8f3fa6e0712acae47016ae46c50028a5a09295e29b9ff177278442ecca442f9c",
+ "published_at": "2026-12-26T10:25:55.187204+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -371,5 +371,29 @@
     73.006565
    ]
   }
- }
+ },
+ "n_day_signals": 0,
+ "day_signal_summary": {
+  "as_of": "2026-12-25",
+  "bars_per_day": 24,
+  "basis": "as_of_utc_day_all_hourly_bars",
+  "n_signals": 0,
+  "note": "E6 官方信号按小时定义；正式日更保留 rows[].action 的 23:00 UTC 收盘 bar 口径，同时对 as_of UTC 日 00:00–23:00 全部 24 根已收盘 1h bar 复用同一冻结基底/门槛扫描并写入 day_signal_summary/day_signals，仅作当日已发生信号回顾",
+  "qualification_scope": "utility_and_inner_conservative_only",
+  "signals_by_H": {},
+  "signals_by_action": {
+   "LONG": 0,
+   "SHORT": 0
+  },
+  "signals_by_side": {},
+  "signals_by_symbol": {},
+  "window_close_utc": "2026-12-26T00:00:00Z",
+  "window_open_utc": "2026-12-25T00:00:00Z"
+ },
+ "dimensions_schema": "crypto_1h_market_v2",
+ "caliber": {
+  "fingerprint": "f6efc9be99ae83e0",
+  "version": "c1"
+ },
+ "pool_reference_snapshot_fp": "0903c712b4b46323c1a99f2bbd7c7c55cd513377e0f090f5b0cd33896dc5a3b4"
 }

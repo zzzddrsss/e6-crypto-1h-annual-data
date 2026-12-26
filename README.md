@@ -7,7 +7,9 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
   `last_bar_open_utc` / `data_cutoff` / `next_update_at` / `file` / `bytes` / `sha256` /
   `spec_id` / `base_policy_id` / `calc_version` / `rule_fingerprint` / `variables_sha256` /
   `frozen_basis`）
-- `daily/<YYYYMMDD>.json`：正式日更产物（当日 23:00 UTC 已收盘 1h bar 的全池预测）
+- `daily/<YYYYMMDD>.json`：正式日更产物（当日 23:00 UTC 已收盘 1h bar 的全池预测；
+  另含 `day_signal_summary` / `day_signals`：同一冻结基底/门槛对 as_of UTC 日 00:00–23:00
+  全部 24 根已收盘 1h bar 的官方信号扫描，用于补足 23:00 单根采样盲区，不改冻结门槛）
 - `manifest.json`：近 120 天正式日产物索引（含 sha256），用于版本核对与回溯
 - `annual_variables.json` / `variables/`：年度变量（2020–2024 复用旧 run=100；
   2025/2026 为 1h 拆分配置=20；2025/2026 合并结果已就绪并纳入，2025 main 不可估如实记录）

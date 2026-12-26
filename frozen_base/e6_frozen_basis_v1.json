@@ -15,7 +15,7 @@
   ],
   "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日/盘中增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
  },
- "rule_hash": "2fa185114260",
+ "rule_hash": "05cd1878f3f3",
  "eligibility_hash": "b545f2b749e9d42f93b7ac3a94a9778b0fef308160280cd4b3259877339cf940",
  "model_pack_hash": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
  "model_structure": [
@@ -208,12 +208,7 @@
    6
   ],
   "latest_exit_bars": 6,
-  "hard_stop_pct": 5.0,
-  "hard_stop_default_enabled": false,
-  "hard_stop_optional": true,
-  "hard_stop_basis": "net_including_round_trip_cost",
-  "hard_stop_trigger_gross_bp": 490.0,
-  "hard_stop_reason": "5% 净亏损硬止损为负优化：主样本 2,672 笔 +24.39bp/笔，比纯固定持有 +53.70bp/笔低 29.31bp，两种 bootstrap 95% CI 严格为负；279 次触发中 60 笔本会盈利，砍掉右尾。默认关闭，仅作可选开关。",
+  "exit_rule_note": "E6（1H）不设固定百分比硬止损：小时级波动太碎，固定百分比止损会被频繁扫掉，实测为负优化（触发多、砍掉右尾）。结论只保留「预测交易段内离场、最晚第 6 根收盘」这一种收口。",
   "barrier_exit": {
    "status": "retired_drag",
    "reason": "原路径屏障退出是拖累项：同一批 2,672 笔入场，固定持有到 H 根收盘 +53.70bp/笔，路径屏障 +18.47bp/笔，差 +35.23bp，两种 bootstrap 95% CI 均为正；2024 年从 -21.56bp 翻到 +13.74bp。"
@@ -234,20 +229,6 @@
    ],
    "fixed_hold_2024_mean_bp": 13.743848,
    "existing_path_2024_mean_bp": -21.560467,
-   "fixed_hold_sl5_mean_bp": 24.392679,
-   "fixed_hold_sl5_minus_fixed_hold_bp": -29.311152,
-   "fixed_hold_sl5_minus_fixed_hold_cluster_ci": [
-    -38.700282,
-    -21.157721
-   ],
-   "fixed_hold_sl5_minus_fixed_hold_block_ci": [
-    -44.325047,
-    -17.111271
-   ],
-   "sl5_stop_triggered_n": 279,
-   "sl5_stop_would_be_winners_n": 60,
-   "sl5_stop_would_be_winners_fixed_sum_bp": 39036.423972,
-   "fixed_loss_gt_5pct_n": 67,
    "fixed_hold_own_cluster_ci": [
     36.140317,
     74.706236
@@ -262,7 +243,7 @@
   "schema": "crypto_1h_annual_vars_v1",
   "market": "crypto_1h",
   "calc_version": 1,
-  "rule_fingerprint": "2fa185114260",
+  "rule_fingerprint": "05cd1878f3f3",
   "policy": {
    "schema": "crypto_1h_annual_base_v1",
    "rule_version": "annual_base_v1",
@@ -290,9 +271,7 @@
     4,
     6
    ],
-   "latest_exit_bars": 6,
-   "hard_stop_pct": 5.0,
-   "hard_stop_default_enabled": false
+   "latest_exit_bars": 6
   },
   "generated_at": "2026-12-26T02:42:13Z",
   "years": {
@@ -1402,8 +1381,8 @@
     "note": "服务器 sha256sum -c 全部 OK；本地镜像由 download_results 跳过 2 个超大流文件，其余关键 JSON/JSONL 逐字节一致"
    }
   },
-  "variables_content_sha256": "d7161702685cd808f5852bfe086995c417c7249caae268518738dfe1746f82ca",
-  "variables_raw_sha256": "b01c5b38144cb43a06b2797f8dd6cf1243a5d0818ec6f25585ff604f7869e1e8",
+  "variables_content_sha256": "ae38b2bd880d6c09b5a2f37dc31dee82486e9afb3f5d525988c0f570cb4f9dd4",
+  "variables_raw_sha256": "f1b499dbfee50e6bdba5d99b6622ee3478ae37f2d2654f9d563bebd0ec16d183",
   "year_bases": {
    "2020": 100,
    "2021": 100,
@@ -1710,5 +1689,5 @@
  "shadow_confirmed": false,
  "api_whitelist": false,
  "flags": {},
- "manifest_sha256": "91b4c4c1fb19fe3e8cdb1fe03a3f62b4b9d2c8ec52c2b1c4d473cb07b2b3f697"
+ "manifest_sha256": "ac8ecd8f047230f046010ea26a1beedcaf05dda11bf05d3554f487c5f30b76fc"
 }

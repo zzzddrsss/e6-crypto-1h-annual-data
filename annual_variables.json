@@ -2,7 +2,7 @@
  "schema": "crypto_1h_annual_vars_v1",
  "market": "crypto_1h",
  "calc_version": 1,
- "rule_fingerprint": "2fa185114260",
+ "rule_fingerprint": "05cd1878f3f3",
  "policy": {
   "schema": "crypto_1h_annual_base_v1",
   "rule_version": "annual_base_v1",
@@ -30,9 +30,7 @@
    4,
    6
   ],
-  "latest_exit_bars": 6,
-  "hard_stop_pct": 5.0,
-  "hard_stop_default_enabled": false
+  "latest_exit_bars": 6
  },
  "generated_at": "2026-12-26T02:42:13Z",
  "years": {

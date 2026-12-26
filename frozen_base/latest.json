@@ -8,8 +8,8 @@
  "interval": "1h",
  "file": "e6_frozen_basis_v1.json",
  "repo_path": "frozen_base/e6_frozen_basis_v1.json",
- "file_sha256": "18dcb33ee865d5a4fbd70ac233f61b93ddeb45c50d43bfdb72fbfd9251aafca8",
- "manifest_sha256": "91b4c4c1fb19fe3e8cdb1fe03a3f62b4b9d2c8ec52c2b1c4d473cb07b2b3f697",
+ "file_sha256": "922773439b6f1e2cd340f42c774ec8bb1e9fdc857fbda300156da3c75c71ff9e",
+ "manifest_sha256": "ac8ecd8f047230f046010ea26a1beedcaf05dda11bf05d3554f487c5f30b76fc",
  "created_at": "2026-12-26T02:42:13Z",
  "baseline_day": "2026-12-25",
  "effective": {
@@ -19,7 +19,7 @@
   ],
   "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日/盘中增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
  },
- "rule_fingerprint": "2fa185114260",
+ "rule_fingerprint": "05cd1878f3f3",
  "year_bases": {
   "2020": 100,
   "2021": 100,
@@ -53,9 +53,7 @@
    4,
    6
   ],
-  "latest_exit_bars": 6,
-  "hard_stop_pct": 5.0,
-  "hard_stop_default_enabled": false
+  "latest_exit_bars": 6
  },
  "merged_2025_2026": {
   "ready": true,

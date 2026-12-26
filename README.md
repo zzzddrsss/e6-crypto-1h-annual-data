@@ -11,11 +11,15 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
   另含 `day_signal_summary` / `day_signals`：同一冻结基底/门槛对 as_of UTC 日 00:00–23:00
   全部 24 根已收盘 1h bar 的官方信号扫描，用于补足 23:00 单根采样盲区，不改冻结门槛）
 - `manifest.json`：近 120 天正式日产物索引（含 sha256），用于版本核对与回溯
+- `daily/<YYYYMMDD>.json` 的 `dimensions` 块（维度契约 `crypto_1h_market_v2`）：
+  `cs`（逐标的横截面维）/ `market`（E4 风格标量维）/ `own_ref`（逐标的自特征，
+  `is_feature=true`）/ `caliber`（口径指纹，供端上白名单）；`rows[].action/side/H`
+  仅为参照（`decision_is_reference=true`），结论由端上按口径自算
 - `annual_variables.json` / `variables/`：年度变量（2020–2024 复用旧 run=100；
   2025/2026 为 1h 拆分配置=20；2025/2026 合并结果已就绪并纳入，2025 main 不可估如实记录）
 - `frozen_base/latest.json` + `frozen_base/e6_frozen_basis_v1.json`：E6 冻结基底
   （2026 BALANCED 屏障、δ=0.05/ρ=0.5/κ=2.0、2026 BALANCED 模型包、离场默认固定持有
-  到 H∈{4,6} 根收盘/最晚第 6 根、5% 净口径硬止损可选且默认关闭）
+  到 H∈{4,6} 根收盘/最晚第 6 根；1H 不设固定百分比硬止损）
 - `intraday/latest.json` + `intraday/manifest.json` + `intraday/snapshots/`：**盘中刷新**
   （每小时 :05 UTC 拉取最新已收盘 1h bar，复用同一冻结基底/模型包，只更新行情与展示，
   不重建年度基底，不改正式 `latest.json` / `daily/` / `manifest.json`）
@@ -40,6 +44,6 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
 - 正式产物 `as_of` 滞后 > 1 天或超过 `next_update_at` + 2h → `stale`：
   `usable_for_signal=false`，仍可展示最近可读产物，不出新信号。
 - 离场证据（开发期暴露，不宣称统计显著）：固定持有 +53.70bp/笔 vs 路径屏障 +18.47bp/笔
-  （差 +35.23bp，双 95% CI 为正；2024 年 -21.56→+13.74）；5% 净亏损硬止损 +24.39bp/笔，
-  比固定持有低 29.31bp（双 95% CI 严格为负；279 次触发中 60 笔本会盈利），默认关闭。
+  （差 +35.23bp，双 95% CI 为正；2024 年 -21.56→+13.74）；1H 不设固定百分比硬止损，
+  只保留「预测交易段内离场、最晚第 6 根收盘」这一种收口。
 - 证据口径：**development_exposed / research_only / accepted=false**；不自动下单。

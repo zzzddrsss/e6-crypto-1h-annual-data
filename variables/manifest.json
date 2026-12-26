@@ -3,8 +3,8 @@
  "market": "crypto_1h",
  "engine": "E6",
  "engine_version": "e6_annual_v1",
- "latest": "2fa185114260",
- "updated_at": "2026-12-26T02:42:46Z",
+ "latest": "05cd1878f3f3",
+ "updated_at": "2026-12-26T13:23:46Z",
  "versions": [
   {
    "rule_fingerprint": "2fa185114260",
@@ -24,6 +24,25 @@
    },
    "generated_at": "2026-12-26T02:42:13Z",
    "published_at": "2026-12-26T02:42:46Z"
+  },
+  {
+   "rule_fingerprint": "05cd1878f3f3",
+   "calc_version": 1,
+   "file": "variables/annual_base_v1/05cd1878f3f3/annual_variables.json",
+   "sha256": "f1b499dbfee50e6bdba5d99b6622ee3478ae37f2d2654f9d563bebd0ec16d183",
+   "content_sha256": "ae38b2bd880d6c09b5a2f37dc31dee82486e9afb3f5d525988c0f570cb4f9dd4",
+   "bytes": 27179,
+   "year_bases": {
+    "2020": 100,
+    "2021": 100,
+    "2022": 100,
+    "2023": 100,
+    "2024": 100,
+    "2025": 20,
+    "2026": 20
+   },
+   "generated_at": "2026-12-26T02:42:13Z",
+   "published_at": "2026-12-26T13:23:46Z"
   }
  ],
  "development_exposed": true,

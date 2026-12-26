@@ -6,13 +6,13 @@
  "interval": "1h",
  "calc_version": 1,
  "rule_version": "annual_base_v1",
- "rule_fingerprint": "2fa185114260",
- "spec_id": "a84737d17e66",
- "base_policy_id": "2fa18511",
- "sha256": "b01c5b38144cb43a06b2797f8dd6cf1243a5d0818ec6f25585ff604f7869e1e8",
- "content_sha256": "d7161702685cd808f5852bfe086995c417c7249caae268518738dfe1746f82ca",
- "bytes": 27241,
- "file": "variables/annual_base_v1/2fa185114260/annual_variables.json",
+ "rule_fingerprint": "05cd1878f3f3",
+ "spec_id": "fed64e6fb7cb",
+ "base_policy_id": "05cd1878",
+ "sha256": "f1b499dbfee50e6bdba5d99b6622ee3478ae37f2d2654f9d563bebd0ec16d183",
+ "content_sha256": "ae38b2bd880d6c09b5a2f37dc31dee82486e9afb3f5d525988c0f570cb4f9dd4",
+ "bytes": 27179,
+ "file": "variables/annual_base_v1/05cd1878f3f3/annual_variables.json",
  "root_file": "annual_variables.json",
  "generated_at": "2026-12-26T02:42:13Z",
  "year_bases": {
@@ -51,9 +51,7 @@
    4,
    6
   ],
-  "latest_exit_bars": 6,
-  "hard_stop_pct": 5.0,
-  "hard_stop_default_enabled": false
+  "latest_exit_bars": 6
  },
  "merged_2025_2026": {
   "ready": true,
@@ -247,7 +245,7 @@
    }
   }
  },
- "published_at": "2026-12-26T02:42:46Z",
+ "published_at": "2026-12-26T13:23:46Z",
  "provenance": {
   "development_exposed": true,
   "research_only": true,

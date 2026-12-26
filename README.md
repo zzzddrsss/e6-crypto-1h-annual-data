@@ -11,6 +11,10 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
   另含 `day_signal_summary` / `day_signals`：同一冻结基底/门槛对 as_of UTC 日 00:00–23:00
   全部 24 根已收盘 1h bar 的官方信号扫描，用于补足 23:00 单根采样盲区，不改冻结门槛）
 - `manifest.json`：近 120 天正式日产物索引（含 sha256），用于版本核对与回溯
+- `daily/<YYYYMMDD>.json` 的 `dimensions` 块（维度契约 `crypto_1h_market_v2`）：
+  `cs`（逐标的横截面维）/ `market`（E4 风格标量维）/ `own_ref`（逐标的自特征，
+  `is_feature=true`）/ `caliber`（口径指纹，供端上白名单）；`rows[].action/side/H`
+  仅为参照（`decision_is_reference=true`），结论由端上按口径自算
 - `annual_variables.json` / `variables/`：年度变量（2020–2024 复用旧 run=100；
   2025/2026 为 1h 拆分配置=20；2025/2026 合并结果已就绪并纳入，2025 main 不可估如实记录）
 - `frozen_base/latest.json` + `frozen_base/e6_frozen_basis_v1.json`：E6 冻结基底

@@ -10,11 +10,10 @@
  "baseline_day": "2026-12-25",
  "effective": {
   "as_of_min": "2026-12-25",
-  "as_of_max_exclusive": "2027-01-01",
   "years": [
    2026
   ],
-  "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日/盘中增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+  "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日/盘中增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
  },
  "rule_hash": "2fa185114260",
  "eligibility_hash": "b545f2b749e9d42f93b7ac3a94a9778b0fef308160280cd4b3259877339cf940",
@@ -1711,5 +1710,5 @@
  "shadow_confirmed": false,
  "api_whitelist": false,
  "flags": {},
- "manifest_sha256": "17e42e3f362f2bbe99a05721a15c2883ad14843b9e7b85a9561c1f293cdb1c5e"
+ "manifest_sha256": "91b4c4c1fb19fe3e8cdb1fe03a3f62b4b9d2c8ec52c2b1c4d473cb07b2b3f697"
 }

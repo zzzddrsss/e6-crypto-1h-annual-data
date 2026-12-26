@@ -4,7 +4,7 @@
  "engine": "E6",
  "engine_version": "e6_annual_v1",
  "latest": "2026-12-26T02:00:00Z",
- "updated_at": "2026-12-26T02:39:29Z",
+ "updated_at": "2026-12-26T02:41:18Z",
  "keep": 48,
  "snapshots": [
   {
@@ -16,8 +16,8 @@
    "official": false,
    "intraday": true,
    "file": "intraday/snapshots/20261226T0200Z.json",
-   "bytes": 56575,
-   "sha256": "8ca18a44a95ee763e5df48e7dcebce9661d387318ccf553fd64693031144feeb",
+   "bytes": 56345,
+   "sha256": "39b285967cf9af154edefc7cbaabcca125e022d22868bed215c24b8ff570b32b",
    "engine": "E6",
    "engine_version": "e6_annual_v1",
    "spec_id": "a84737d17e66",
@@ -27,7 +27,7 @@
    "model_pack_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
    "n_symbols": 10,
    "n_actions": 0,
-   "published_at": "2026-12-26T02:39:29Z",
+   "published_at": "2026-12-26T02:41:18Z",
    "frozen_basis": {
     "schema": "e6_frozen_basis_binding_v1",
     "version": "v1",

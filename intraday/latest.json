@@ -5,9 +5,9 @@
  "engine_version": "e6_annual_v1",
  "interval": "1h",
  "as_of": "2026-12-26",
- "last_bar_open_utc": "2026-12-26T01:00:00Z",
- "data_cutoff": "2026-12-26T02:00:00Z",
- "next_update_at": "2026-12-26T03:05:00Z",
+ "last_bar_open_utc": "2026-12-26T02:00:00Z",
+ "data_cutoff": "2026-12-26T03:00:00Z",
+ "next_update_at": "2026-12-26T04:05:00Z",
  "snapshot_type": "intraday_hourly_refresh",
  "official": false,
  "intraday": true,
@@ -19,10 +19,10 @@
  "model_pack_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
  "n_symbols": 10,
  "n_actions": 0,
- "file": "intraday/snapshots/20261226T0200Z.json",
- "bytes": 56581,
- "sha256": "5184bdd72c5ff089343fee2062bf3a9aabfd65e8a16aa775f84fe57dbe7004ac",
- "published_at": "2026-12-26T02:43:17.160938+00:00",
+ "file": "intraday/snapshots/20261226T0300Z.json",
+ "bytes": 56489,
+ "sha256": "8d8ea9875c249864e8599aa6fd7a84276ec043bce630c3a08d835d7717d9d697",
+ "published_at": "2026-12-26T03:16:37.022546+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -32,16 +32,15 @@
   "schema": "e6_frozen_basis_binding_v1",
   "version": "v1",
   "basis_id": "e6-frozen-2026-balanced-v1",
-  "manifest_sha256": "17e42e3f362f2bbe99a05721a15c2883ad14843b9e7b85a9561c1f293cdb1c5e",
-  "manifest_file_sha256": "6c39b64af21fa40006273fe67aa2ad718af28f4f4664e861f9e4e9e533806db5",
+  "manifest_sha256": "91b4c4c1fb19fe3e8cdb1fe03a3f62b4b9d2c8ec52c2b1c4d473cb07b2b3f697",
+  "manifest_file_sha256": "18dcb33ee865d5a4fbd70ac233f61b93ddeb45c50d43bfdb72fbfd9251aafca8",
   "baseline_day": "2026-12-25",
   "effective": {
    "as_of_min": "2026-12-25",
-   "as_of_max_exclusive": "2027-01-01",
    "years": [
     2026
    ],
-   "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日/盘中增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+   "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日/盘中增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
   },
   "rule_fingerprint": "2fa185114260",
   "year_bases": {

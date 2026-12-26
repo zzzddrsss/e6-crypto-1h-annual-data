@@ -1,4 +1,4 @@
-# crypto-1h-annual-data — E6 加密 1H 年度基底只读产物
+# e6-crypto-1h-annual-data — E6 加密 1H 年度基底只读产物
 
 E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只读研究产物**。
 本仓只放聚合后的研究产物，不含代码、原始行情或模型权重。

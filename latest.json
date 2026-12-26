@@ -20,9 +20,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261225.json",
- "bytes": 56494,
- "sha256": "6a2e7676f268a2106d0066724c52941775fd2c1dc77ca754890a0ed2642d4752",
- "published_at": "2026-12-26T03:15:45.132327+00:00",
+ "bytes": 56484,
+ "sha256": "30a675b04d5d91788a5ef4f0c01182b117c8ef0d6b61959233986feee9dddba7",
+ "published_at": "2026-12-26T03:58:43.633501+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -202,7 +202,7 @@
  "e6": {
   "engine": "E6",
   "version": "e6_annual_v1",
-  "label": "E6 加密 1H 年度基底",
+  "label": "E6 加密 1H",
   "interval": "1h",
   "holding_bars": [
    4,

@@ -6,7 +6,7 @@
  "engine_version": "e6_annual_v1",
  "market": "crypto_1h",
  "interval": "1h",
- "created_at": "2026-12-26T02:30:30Z",
+ "created_at": "2026-12-26T02:42:13Z",
  "baseline_day": "2026-12-25",
  "effective": {
   "as_of_min": "2026-12-25",
@@ -170,7 +170,7 @@
    "net_bp_per_trade": 52.06336693369773,
    "net_bp_sum": 1405.7109072098388,
    "decision_status": "estimable",
-   "n_signals": 0,
+   "n_signals": 39,
    "selected_barrier_id": "BALANCED",
    "thresholds": {
     "delta": 0.05,
@@ -295,7 +295,7 @@
    "hard_stop_pct": 5.0,
    "hard_stop_default_enabled": false
   },
-  "generated_at": "2026-12-26T02:30:30Z",
+  "generated_at": "2026-12-26T02:42:13Z",
   "years": {
    "2020": {
     "min_closed_trades": 100,
@@ -388,7 +388,7 @@
       "net_bp_per_trade": 49.84515568997,
       "net_bp_sum": 27963.13234207317,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 868,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -401,7 +401,7 @@
       "net_bp_per_trade": 5.489350260859978,
       "net_bp_sum": 24202.545300131642,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 7671,
       "selected_barrier_id": "WIDE_TP",
       "thresholds": {
        "delta": 0.025,
@@ -502,7 +502,7 @@
       "net_bp_per_trade": 10.222652840550046,
       "net_bp_sum": 18523.44694707668,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 2837,
       "selected_barrier_id": "WIDE_TP",
       "thresholds": {
        "delta": 0.025,
@@ -515,7 +515,7 @@
       "net_bp_per_trade": 93.2753321826385,
       "net_bp_sum": 12592.169844656197,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 204,
       "selected_barrier_id": "WIDE_TP",
       "thresholds": {
        "delta": 0.05,
@@ -616,7 +616,7 @@
       "net_bp_per_trade": 139.88149286470681,
       "net_bp_sum": 4895.852250264738,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 37,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -629,7 +629,7 @@
       "net_bp_per_trade": 127.8855876525352,
       "net_bp_sum": 1918.283814788028,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 22,
       "selected_barrier_id": "WIDE_TP",
       "thresholds": {
        "delta": 0.05,
@@ -730,7 +730,7 @@
       "net_bp_per_trade": 3.9136541901203463,
       "net_bp_sum": 563.5662033773299,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 213,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -743,7 +743,7 @@
       "net_bp_per_trade": 3.3330266499063494,
       "net_bp_sum": 596.6117703332366,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 338,
       "selected_barrier_id": "WIDE_TP",
       "thresholds": {
        "delta": 0.025,
@@ -844,7 +844,7 @@
       "net_bp_per_trade": -21.56046726991538,
       "net_bp_sum": -2587.256072389846,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 153,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -857,7 +857,7 @@
       "net_bp_per_trade": -15.958174441445705,
       "net_bp_sum": -4548.079715812026,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 509,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -972,7 +972,7 @@
       "net_bp_per_trade": 3.7512380312848976,
       "net_bp_sum": 7637.520631696051,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 3421,
       "selected_barrier_id": "WIDE_TP",
       "thresholds": {
        "delta": 0.0,
@@ -1077,7 +1077,7 @@
       "net_bp_per_trade": 52.06336693369773,
       "net_bp_sum": 1405.7109072098388,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 39,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -1090,7 +1090,7 @@
       "net_bp_per_trade": -22.406725508975434,
       "net_bp_sum": -2599.1801590411505,
       "decision_status": "estimable",
-      "n_signals": 0,
+      "n_signals": 156,
       "selected_barrier_id": "BALANCED",
       "thresholds": {
        "delta": 0.05,
@@ -1145,7 +1145,7 @@
      "net_bp_per_trade": 49.84515568997,
      "net_bp_sum": 27963.13234207317,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 868,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1158,7 +1158,7 @@
      "net_bp_per_trade": 10.222652840550046,
      "net_bp_sum": 18523.44694707668,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 2837,
      "selected_barrier_id": "WIDE_TP",
      "thresholds": {
       "delta": 0.025,
@@ -1171,7 +1171,7 @@
      "net_bp_per_trade": 139.88149286470681,
      "net_bp_sum": 4895.852250264738,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 37,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1184,7 +1184,7 @@
      "net_bp_per_trade": 3.9136541901203463,
      "net_bp_sum": 563.5662033773299,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 213,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1197,7 +1197,7 @@
      "net_bp_per_trade": -21.56046726991538,
      "net_bp_sum": -2587.256072389846,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 153,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1224,7 +1224,7 @@
      "net_bp_per_trade": 52.06336693369773,
      "net_bp_sum": 1405.7109072098388,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 39,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1239,7 +1239,7 @@
      "net_bp_per_trade": 5.489350260859978,
      "net_bp_sum": 24202.545300131642,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 7671,
      "selected_barrier_id": "WIDE_TP",
      "thresholds": {
       "delta": 0.025,
@@ -1252,7 +1252,7 @@
      "net_bp_per_trade": 93.2753321826385,
      "net_bp_sum": 12592.169844656197,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 204,
      "selected_barrier_id": "WIDE_TP",
      "thresholds": {
       "delta": 0.05,
@@ -1265,7 +1265,7 @@
      "net_bp_per_trade": 127.8855876525352,
      "net_bp_sum": 1918.283814788028,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 22,
      "selected_barrier_id": "WIDE_TP",
      "thresholds": {
       "delta": 0.05,
@@ -1278,7 +1278,7 @@
      "net_bp_per_trade": 3.3330266499063494,
      "net_bp_sum": 596.6117703332366,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 338,
      "selected_barrier_id": "WIDE_TP",
      "thresholds": {
       "delta": 0.025,
@@ -1291,7 +1291,7 @@
      "net_bp_per_trade": -15.958174441445705,
      "net_bp_sum": -4548.079715812026,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 509,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1304,7 +1304,7 @@
      "net_bp_per_trade": 3.7512380312848976,
      "net_bp_sum": 7637.520631696051,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 3421,
      "selected_barrier_id": "WIDE_TP",
      "thresholds": {
       "delta": 0.0,
@@ -1317,7 +1317,7 @@
      "net_bp_per_trade": -22.406725508975434,
      "net_bp_sum": -2599.1801590411505,
      "decision_status": "estimable",
-     "n_signals": 0,
+     "n_signals": 156,
      "selected_barrier_id": "BALANCED",
      "thresholds": {
       "delta": 0.05,
@@ -1403,8 +1403,8 @@
     "note": "服务器 sha256sum -c 全部 OK；本地镜像由 download_results 跳过 2 个超大流文件，其余关键 JSON/JSONL 逐字节一致"
    }
   },
-  "variables_content_sha256": "2afbfa62aa64050aca002158a3f0b32aeea8c45df34633c56d299d95a534176d",
-  "variables_raw_sha256": "ab577b61e03d423c5406eb95dd95a84858e75a29ef591b6e9040871058bca746",
+  "variables_content_sha256": "d7161702685cd808f5852bfe086995c417c7249caae268518738dfe1746f82ca",
+  "variables_raw_sha256": "b01c5b38144cb43a06b2797f8dd6cf1243a5d0818ec6f25585ff604f7869e1e8",
   "year_bases": {
    "2020": 100,
    "2021": 100,
@@ -1438,7 +1438,7 @@
     "net_bp_per_trade": 49.84515568997,
     "net_bp_sum": 27963.13234207317,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 868,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1451,7 +1451,7 @@
     "net_bp_per_trade": 10.222652840550046,
     "net_bp_sum": 18523.44694707668,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 2837,
     "selected_barrier_id": "WIDE_TP",
     "thresholds": {
      "delta": 0.025,
@@ -1464,7 +1464,7 @@
     "net_bp_per_trade": 139.88149286470681,
     "net_bp_sum": 4895.852250264738,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 37,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1477,7 +1477,7 @@
     "net_bp_per_trade": 3.9136541901203463,
     "net_bp_sum": 563.5662033773299,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 213,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1490,7 +1490,7 @@
     "net_bp_per_trade": -21.56046726991538,
     "net_bp_sum": -2587.256072389846,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 153,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1517,7 +1517,7 @@
     "net_bp_per_trade": 52.06336693369773,
     "net_bp_sum": 1405.7109072098388,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 39,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1532,7 +1532,7 @@
     "net_bp_per_trade": 5.489350260859978,
     "net_bp_sum": 24202.545300131642,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 7671,
     "selected_barrier_id": "WIDE_TP",
     "thresholds": {
      "delta": 0.025,
@@ -1545,7 +1545,7 @@
     "net_bp_per_trade": 93.2753321826385,
     "net_bp_sum": 12592.169844656197,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 204,
     "selected_barrier_id": "WIDE_TP",
     "thresholds": {
      "delta": 0.05,
@@ -1558,7 +1558,7 @@
     "net_bp_per_trade": 127.8855876525352,
     "net_bp_sum": 1918.283814788028,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 22,
     "selected_barrier_id": "WIDE_TP",
     "thresholds": {
      "delta": 0.05,
@@ -1571,7 +1571,7 @@
     "net_bp_per_trade": 3.3330266499063494,
     "net_bp_sum": 596.6117703332366,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 338,
     "selected_barrier_id": "WIDE_TP",
     "thresholds": {
      "delta": 0.025,
@@ -1584,7 +1584,7 @@
     "net_bp_per_trade": -15.958174441445705,
     "net_bp_sum": -4548.079715812026,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 509,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1597,7 +1597,7 @@
     "net_bp_per_trade": 3.7512380312848976,
     "net_bp_sum": 7637.520631696051,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 3421,
     "selected_barrier_id": "WIDE_TP",
     "thresholds": {
      "delta": 0.0,
@@ -1610,7 +1610,7 @@
     "net_bp_per_trade": -22.406725508975434,
     "net_bp_sum": -2599.1801590411505,
     "decision_status": "estimable",
-    "n_signals": 0,
+    "n_signals": 156,
     "selected_barrier_id": "BALANCED",
     "thresholds": {
      "delta": 0.05,
@@ -1711,5 +1711,5 @@
  "shadow_confirmed": false,
  "api_whitelist": false,
  "flags": {},
- "manifest_sha256": "f5b3dbbef313e6dd7bb1d7cbbec4c9adde9b68c4eda0ddb496127b19bd98c629"
+ "manifest_sha256": "17e42e3f362f2bbe99a05721a15c2883ad14843b9e7b85a9561c1f293cdb1c5e"
 }

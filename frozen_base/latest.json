@@ -8,9 +8,9 @@
  "interval": "1h",
  "file": "e6_frozen_basis_v1.json",
  "repo_path": "frozen_base/e6_frozen_basis_v1.json",
- "file_sha256": "7d69360386aa1ffc101cb2d408499b69ce13e7eefccf9763f6d25c8e45b577ec",
- "manifest_sha256": "f5b3dbbef313e6dd7bb1d7cbbec4c9adde9b68c4eda0ddb496127b19bd98c629",
- "created_at": "2026-12-26T02:30:30Z",
+ "file_sha256": "6c39b64af21fa40006273fe67aa2ad718af28f4f4664e861f9e4e9e533806db5",
+ "manifest_sha256": "17e42e3f362f2bbe99a05721a15c2883ad14843b9e7b85a9561c1f293cdb1c5e",
+ "created_at": "2026-12-26T02:42:13Z",
  "baseline_day": "2026-12-25",
  "effective": {
   "as_of_min": "2026-12-25",

@@ -20,9 +20,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261225.json",
- "bytes": 56442,
- "sha256": "19b060a959af9f9698167767d323a5a5814a602e8dcf8c06b4dfcfa081a10dab",
- "published_at": "2026-12-26T02:42:41.908810+00:00",
+ "bytes": 56494,
+ "sha256": "6a2e7676f268a2106d0066724c52941775fd2c1dc77ca754890a0ed2642d4752",
+ "published_at": "2026-12-26T03:15:45.132327+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -32,16 +32,15 @@
   "schema": "e6_frozen_basis_binding_v1",
   "version": "v1",
   "basis_id": "e6-frozen-2026-balanced-v1",
-  "manifest_sha256": "17e42e3f362f2bbe99a05721a15c2883ad14843b9e7b85a9561c1f293cdb1c5e",
-  "manifest_file_sha256": "6c39b64af21fa40006273fe67aa2ad718af28f4f4664e861f9e4e9e533806db5",
+  "manifest_sha256": "91b4c4c1fb19fe3e8cdb1fe03a3f62b4b9d2c8ec52c2b1c4d473cb07b2b3f697",
+  "manifest_file_sha256": "18dcb33ee865d5a4fbd70ac233f61b93ddeb45c50d43bfdb72fbfd9251aafca8",
   "baseline_day": "2026-12-25",
   "effective": {
    "as_of_min": "2026-12-25",
-   "as_of_max_exclusive": "2027-01-01",
    "years": [
     2026
    ],
-   "rule": "仅当 as_of ∈ 生效年度且 as_of >= baseline_day 时按冻结基底做每日/盘中增量；缺失/损坏/越界一律显式失败，禁止回退或静默换包"
+   "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日/盘中增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
   },
   "rule_fingerprint": "2fa185114260",
   "year_bases": {

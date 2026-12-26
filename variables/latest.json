@@ -1,0 +1,266 @@
+{
+ "schema": "crypto_1h_annual_variables_pointer_v1",
+ "market": "crypto_1h",
+ "engine": "E6",
+ "engine_version": "e6_annual_v1",
+ "interval": "1h",
+ "calc_version": 1,
+ "rule_version": "annual_base_v1",
+ "rule_fingerprint": "2fa185114260",
+ "spec_id": "a84737d17e66",
+ "base_policy_id": "2fa18511",
+ "sha256": "ab577b61e03d423c5406eb95dd95a84858e75a29ef591b6e9040871058bca746",
+ "content_sha256": "2afbfa62aa64050aca002158a3f0b32aeea8c45df34633c56d299d95a534176d",
+ "bytes": 27189,
+ "file": "variables/annual_base_v1/2fa185114260/annual_variables.json",
+ "root_file": "annual_variables.json",
+ "generated_at": "2026-12-26T02:30:30Z",
+ "year_bases": {
+  "2020": 100,
+  "2021": 100,
+  "2022": 100,
+  "2023": 100,
+  "2024": 100,
+  "2025": 20,
+  "2026": 20
+ },
+ "policy": {
+  "schema": "crypto_1h_annual_base_v1",
+  "rule_version": "annual_base_v1",
+  "method": "config_split_fixed_min_closed",
+  "interval": "1h",
+  "inner_min_closed_trades": 20,
+  "inner_min_symbols": 5,
+  "reused_old_run_years": [
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "reused_old_run_min_closed_trades": 100,
+  "new_line_years": [
+   2025,
+   2026
+  ],
+  "source": "merged_crypto_1h_2020_2026",
+  "feature_set": "F3",
+  "round_trip_cost_bp": 10.0,
+  "exit_default": "fixed_hold_to_H_close",
+  "holding_bars": [
+   4,
+   6
+  ],
+  "latest_exit_bars": 6,
+  "hard_stop_pct": 5.0,
+  "hard_stop_default_enabled": false
+ },
+ "merged_2025_2026": {
+  "ready": true,
+  "status": "ready",
+  "snapshot_last_bar_utc": "2026-12-19 23:00:00",
+  "main_by_year": {
+   "2020": {
+    "n_closed": 561,
+    "net_bp_per_trade": 49.84515568997,
+    "net_bp_sum": 27963.13234207317,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2021": {
+    "n_closed": 1812,
+    "net_bp_per_trade": 10.222652840550046,
+    "net_bp_sum": 18523.44694707668,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   },
+   "2022": {
+    "n_closed": 35,
+    "net_bp_per_trade": 139.88149286470681,
+    "net_bp_sum": 4895.852250264738,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2023": {
+    "n_closed": 144,
+    "net_bp_per_trade": 3.9136541901203463,
+    "net_bp_sum": 563.5662033773299,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2024": {
+    "n_closed": 120,
+    "net_bp_per_trade": -21.56046726991538,
+    "net_bp_sum": -2587.256072389846,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   },
+   "2025": {
+    "n_closed": 0,
+    "net_bp_per_trade": null,
+    "net_bp_sum": 0.0,
+    "n_signals": 0,
+    "n_symbols": 0,
+    "decision_status": "decision_not_estimable",
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2026": {
+    "n_closed": 27,
+    "net_bp_per_trade": 52.06336693369773,
+    "net_bp_sum": 1405.7109072098388,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   }
+  },
+  "control_by_year": {
+   "2020": {
+    "n_closed": 4409,
+    "net_bp_per_trade": 5.489350260859978,
+    "net_bp_sum": 24202.545300131642,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2021": {
+    "n_closed": 135,
+    "net_bp_per_trade": 93.2753321826385,
+    "net_bp_sum": 12592.169844656197,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2022": {
+    "n_closed": 15,
+    "net_bp_per_trade": 127.8855876525352,
+    "net_bp_sum": 1918.283814788028,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2023": {
+    "n_closed": 179,
+    "net_bp_per_trade": 3.3330266499063494,
+    "net_bp_sum": 596.6117703332366,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.025,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   },
+   "2024": {
+    "n_closed": 285,
+    "net_bp_per_trade": -15.958174441445705,
+    "net_bp_sum": -4548.079715812026,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 2.0,
+     "rho": 0.5
+    }
+   },
+   "2025": {
+    "n_closed": 2036,
+    "net_bp_per_trade": 3.7512380312848976,
+    "net_bp_sum": 7637.520631696051,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "WIDE_TP",
+    "thresholds": {
+     "delta": 0.0,
+     "kappa": 1.5,
+     "rho": 0.5
+    }
+   },
+   "2026": {
+    "n_closed": 116,
+    "net_bp_per_trade": -22.406725508975434,
+    "net_bp_sum": -2599.1801590411505,
+    "decision_status": "estimable",
+    "n_signals": 0,
+    "selected_barrier_id": "BALANCED",
+    "thresholds": {
+     "delta": 0.05,
+     "kappa": 1.0,
+     "rho": 0.5
+    }
+   }
+  }
+ },
+ "published_at": "2026-12-26T02:38:53Z",
+ "provenance": {
+  "development_exposed": true,
+  "research_only": true,
+  "accepted": false,
+  "shadow_confirmed": false,
+  "api_whitelist": false,
+  "source": "merged_crypto_1h_2020_2026 (2025/2026 ready)",
+  "snapshot_last_bar_utc": "2026-12-19 23:00:00",
+  "exit_policy_source": "scratch/_probe_tmp/crypto_1h_fixed_results.json (2020-2024 main 2,672 entries)"
+ },
+ "development_exposed": true,
+ "research_only": true,
+ "accepted": false,
+ "shadow_confirmed": false,
+ "api_whitelist": false
+}

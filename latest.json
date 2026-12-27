@@ -4,10 +4,10 @@
  "engine": "E6",
  "engine_version": "e6_annual_v1",
  "interval": "1h",
- "as_of": "2026-12-25",
- "last_bar_open_utc": "2026-12-25T23:00:00Z",
- "data_cutoff": "2026-12-26T00:00:00Z",
- "next_update_at": "2026-12-27T00:30:00Z",
+ "as_of": "2026-12-26",
+ "last_bar_open_utc": "2026-12-26T23:00:00Z",
+ "data_cutoff": "2026-12-27T00:00:00Z",
+ "next_update_at": "2026-12-28T00:30:00Z",
  "snapshot_type": "official_daily",
  "official": true,
  "intraday": false,
@@ -19,10 +19,10 @@
  "model_pack_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
  "n_symbols": 10,
  "n_actions": 0,
- "file": "daily/20261225.json",
- "bytes": 130789,
- "sha256": "57df5ac5f94ee03e16a56323a90d28279ece75641e31b1161e8cb6a5098060ea",
- "published_at": "2026-12-26T12:27:26.520979+00:00",
+ "file": "daily/20261226.json",
+ "bytes": 130894,
+ "sha256": "55845e35eaf9fdb1d923810bd3519a98b08ef8bb8cee11ce777da04dba8e14e8",
+ "published_at": "2026-12-27T06:12:19.672252+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -299,7 +299,7 @@
  },
  "n_day_signals": 0,
  "day_signal_summary": {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "bars_per_day": 24,
   "basis": "as_of_utc_day_all_hourly_bars",
   "n_signals": 0,
@@ -312,13 +312,13 @@
   },
   "signals_by_side": {},
   "signals_by_symbol": {},
-  "window_close_utc": "2026-12-26T00:00:00Z",
-  "window_open_utc": "2026-12-25T00:00:00Z"
+  "window_close_utc": "2026-12-27T00:00:00Z",
+  "window_open_utc": "2026-12-26T00:00:00Z"
  },
  "dimensions_schema": "crypto_1h_market_v2",
  "caliber": {
   "fingerprint": "f6efc9be99ae83e0",
   "version": "c1"
  },
- "pool_reference_snapshot_fp": "68b0e5633b76dfdf7b9b608193e97dafe27ac51b9921e91d67fdd9c4e71d9f31"
+ "pool_reference_snapshot_fp": "b4baa3a952b08c27b0c571ef2d6e443a56c3f6c23b511a5da7798c5637abf9fc"
 }

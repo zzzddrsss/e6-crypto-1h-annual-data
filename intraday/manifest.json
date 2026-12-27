@@ -3,8 +3,8 @@
  "market": "crypto_1h",
  "engine": "E6",
  "engine_version": "e6_annual_v1",
- "latest": "2026-12-27T19:00:00Z",
- "updated_at": "2026-12-27T19:30:09Z",
+ "latest": "2026-12-27T23:00:00Z",
+ "updated_at": "2026-12-27T23:35:53Z",
  "keep": 48,
  "snapshots": [
   {
@@ -1478,6 +1478,180 @@
    "n_symbols": 10,
    "n_actions": 0,
    "published_at": "2026-12-27T19:30:09Z",
+   "frozen_basis": {
+    "schema": "e6_frozen_basis_binding_v1",
+    "version": "v1",
+    "basis_id": "e6-frozen-2026-balanced-v1",
+    "manifest_sha256": "ac8ecd8f047230f046010ea26a1beedcaf05dda11bf05d3554f487c5f30b76fc",
+    "manifest_file_sha256": "922773439b6f1e2cd340f42c774ec8bb1e9fdc857fbda300156da3c75c71ff9e",
+    "baseline_day": "2026-12-25",
+    "effective": {
+     "as_of_min": "2026-12-25",
+     "years": [
+      2026
+     ],
+     "rule": "as_of >= baseline_day 起持续沿用冻结基底做每日/盘中增量（不设到期日，不做跨年度处理/重新冻结，越过年度边界仍沿用现行基底）；缺失/损坏/早于基线一律显式失败，禁止回退或静默换包"
+    },
+    "rule_fingerprint": "05cd1878f3f3",
+    "year_bases": {
+     "2020": 100,
+     "2021": 100,
+     "2022": 100,
+     "2023": 100,
+     "2024": 100,
+     "2025": 20,
+     "2026": 20
+    },
+    "selected_year": 2026,
+    "barrier_spec": {
+     "id": "BALANCED",
+     "k_tp": 1.0,
+     "k_sl": 1.0
+    },
+    "thresholds": {
+     "delta": 0.05,
+     "rho": 0.5,
+     "kappa": 2.0
+    },
+    "min_closed_trades": 20,
+    "model_pack": {
+     "file": "crypto_1h_2026_BALANCED_42f8ec8a7f4b18efdcda.pkl",
+     "file_sha256": "8d4cb527d62d0975428d408efae97d6d91076f2f5f22d6f0c8c15bad2823951a",
+     "pack_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
+     "model_content_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243"
+    },
+    "exit_policy": {
+     "default": "fixed_hold_to_H_close",
+     "entry": "signal_t_plus_1_open",
+     "exit": "signal_t_plus_H_close",
+     "holding_bars": [
+      4,
+      6
+     ],
+     "latest_exit_bars": 6,
+     "exit_rule_note": "E6（1H）不设固定百分比硬止损：小时级波动太碎，固定百分比止损会被频繁扫掉，实测为负优化（触发多、砍掉右尾）。结论只保留「预测交易段内离场、最晚第 6 根收盘」这一种收口。",
+     "barrier_exit": {
+      "status": "retired_drag",
+      "reason": "原路径屏障退出是拖累项：同一批 2,672 笔入场，固定持有到 H 根收盘 +53.70bp/笔，路径屏障 +18.47bp/笔，差 +35.23bp，两种 bootstrap 95% CI 均为正；2024 年从 -21.56bp 翻到 +13.74bp。"
+     },
+     "evidence": {
+      "source": "scratch/_probe_tmp/crypto_1h_fixed_results.json (2020-2024 main 2,672 entries)",
+      "n_trades": 2672,
+      "existing_path_mean_bp": 18.472583,
+      "fixed_hold_mean_bp": 53.703831,
+      "fixed_hold_minus_existing_bp": 35.231248,
+      "fixed_hold_minus_existing_cluster_ci": [
+       21.394026,
+       52.215152
+      ],
+      "fixed_hold_minus_existing_block_ci": [
+       21.250237,
+       51.574699
+      ],
+      "fixed_hold_2024_mean_bp": 13.743848,
+      "existing_path_2024_mean_bp": -21.560467,
+      "fixed_hold_own_cluster_ci": [
+       36.140317,
+       74.706236
+      ],
+      "fixed_hold_own_block_ci": [
+       34.645083,
+       73.006565
+      ]
+     }
+    },
+    "round_trip_cost_bp": 10.0,
+    "merged_2025_2026": {
+     "ready": true,
+     "status": "ready",
+     "source": "/data/plan_d_runs_1226/merged_crypto_1h_2020_2026",
+     "snapshot_last_bar_utc": "2026-12-19 23:00:00",
+     "main_2025": {
+      "n_closed": 0,
+      "net_bp_per_trade": null,
+      "net_bp_sum": 0.0,
+      "n_signals": 0,
+      "n_symbols": 0,
+      "decision_status": "decision_not_estimable",
+      "selected_barrier_id": "BALANCED",
+      "thresholds": {
+       "delta": 0.05,
+       "kappa": 1.0,
+       "rho": 0.5
+      }
+     },
+     "main_2026": {
+      "n_closed": 27,
+      "net_bp_per_trade": 52.06336693369773,
+      "net_bp_sum": 1405.7109072098388,
+      "decision_status": "estimable",
+      "n_signals": 39,
+      "selected_barrier_id": "BALANCED",
+      "thresholds": {
+       "delta": 0.05,
+       "kappa": 2.0,
+       "rho": 0.5
+      }
+     },
+     "control_2025": {
+      "n_closed": 2036,
+      "net_bp_per_trade": 3.7512380312848976,
+      "net_bp_sum": 7637.520631696051,
+      "decision_status": "estimable",
+      "n_signals": 3421,
+      "selected_barrier_id": "WIDE_TP",
+      "thresholds": {
+       "delta": 0.0,
+       "kappa": 1.5,
+       "rho": 0.5
+      }
+     },
+     "control_2026": {
+      "n_closed": 116,
+      "net_bp_per_trade": -22.406725508975434,
+      "net_bp_sum": -2599.1801590411505,
+      "decision_status": "estimable",
+      "n_signals": 156,
+      "selected_barrier_id": "BALANCED",
+      "thresholds": {
+       "delta": 0.05,
+       "kappa": 1.0,
+       "rho": 0.5
+      }
+     }
+    },
+    "evidence": {
+     "development_exposed": true,
+     "research_only": true,
+     "accepted": false,
+     "shadow_confirmed": false,
+     "api_whitelist": false,
+     "evidence_class": "development_mainstream10_2020_2026_exposed_mixed_source_stitched",
+     "note": "E6 开发期暴露研究口径；2025/2026 合并结果已就绪并纳入，2025 main 不可估如实记录；不宣称统计显著、不自动下单"
+    }
+   }
+  },
+  {
+   "as_of": "2026-12-27",
+   "data_cutoff": "2026-12-27T23:00:00Z",
+   "last_bar_open_utc": "2026-12-27T22:00:00Z",
+   "next_update_at": "2026-12-28T00:05:00Z",
+   "snapshot_type": "intraday_hourly_refresh",
+   "official": false,
+   "intraday": true,
+   "file": "intraday/snapshots/20261227T2300Z.json",
+   "bytes": 129248,
+   "sha256": "8ef2599db4eca3b4bd43700a61044bfb54a1f0b7537ceef3496f4571cfbf38f0",
+   "engine": "E6",
+   "engine_version": "e6_annual_v1",
+   "spec_id": "fed64e6fb7cb",
+   "base_policy_id": "05cd1878",
+   "rule_fingerprint": "05cd1878f3f3",
+   "variables_sha256": "ae38b2bd880d6c09b5a2f37dc31dee82486e9afb3f5d525988c0f570cb4f9dd4",
+   "model_pack_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
+   "n_symbols": 10,
+   "n_actions": 0,
+   "published_at": "2026-12-27T23:35:53Z",
    "frozen_basis": {
     "schema": "e6_frozen_basis_binding_v1",
     "version": "v1",

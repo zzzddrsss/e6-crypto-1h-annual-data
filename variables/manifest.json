@@ -7,25 +7,6 @@
  "updated_at": "2026-12-26T13:23:46Z",
  "versions": [
   {
-   "rule_fingerprint": "2fa185114260",
-   "calc_version": 1,
-   "file": "variables/annual_base_v1/2fa185114260/annual_variables.json",
-   "sha256": "b01c5b38144cb43a06b2797f8dd6cf1243a5d0818ec6f25585ff604f7869e1e8",
-   "content_sha256": "d7161702685cd808f5852bfe086995c417c7249caae268518738dfe1746f82ca",
-   "bytes": 27241,
-   "year_bases": {
-    "2020": 100,
-    "2021": 100,
-    "2022": 100,
-    "2023": 100,
-    "2024": 100,
-    "2025": 20,
-    "2026": 20
-   },
-   "generated_at": "2026-12-26T02:42:13Z",
-   "published_at": "2026-12-26T02:42:46Z"
-  },
-  {
    "rule_fingerprint": "05cd1878f3f3",
    "calc_version": 1,
    "file": "variables/annual_base_v1/05cd1878f3f3/annual_variables.json",

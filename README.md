@@ -10,7 +10,10 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
 - `daily/<YYYYMMDD>.json`：正式日更产物（当日 23:00 UTC 已收盘 1h bar 的全池预测；
   另含 `day_signal_summary` / `day_signals`：同一冻结基底/门槛对 as_of UTC 日 00:00–23:00
   全部 24 根已收盘 1h bar 的官方信号扫描，用于补足 23:00 单根采样盲区，不改冻结门槛）
-- `manifest.json`：近 120 天正式日产物索引（含 sha256），用于版本核对与回溯
+- `manifest.json`：历史正式日产物索引（含 sha256），用于版本核对与回溯（不再按天数裁剪）
+- 历史归档：旧日期正式日产物、盘中快照与年度变量版本在每次发布后自动移入公开归档仓
+  `zzzddrsss/json-data`（`e6-crypto-1h-annual-data/<原相对路径>`）永久保存；
+  本仓 `daily/`、`intraday/snapshots/`、`variables/` 只保留最新一份
 - `daily/<YYYYMMDD>.json` 的 `dimensions` 块（维度契约 `crypto_1h_market_v2`）：
   `cs`（逐标的横截面维）/ `market`（E4 风格标量维）/ `own_ref`（逐标的自特征，
   `is_feature=true`）/ `caliber`（口径指纹，供端上白名单）；`rows[].action/side/H`

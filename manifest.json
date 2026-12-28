@@ -6,7 +6,6 @@
  "interval": "1h",
  "latest": "2026-12-27",
  "updated_at": "2026-12-28T02:43:53Z",
- "keep_days": 120,
  "days": [
   {
    "as_of": "2026-12-25",
@@ -209,7 +208,9 @@
      "evidence_class": "development_mainstream10_2020_2026_exposed_mixed_source_stitched",
      "note": "E6 开发期暴露研究口径；2025/2026 合并结果已就绪并纳入，2025 main 不可估如实记录；不宣称统计显著、不自动下单"
     }
-   }
+   },
+   "archived": true,
+   "archive_path": "e6-crypto-1h-annual-data/daily/20261225.json"
   },
   {
    "as_of": "2026-12-26",
@@ -412,7 +413,9 @@
      "evidence_class": "development_mainstream10_2020_2026_exposed_mixed_source_stitched",
      "note": "E6 开发期暴露研究口径；2025/2026 合并结果已就绪并纳入，2025 main 不可估如实记录；不宣称统计显著、不自动下单"
     }
-   }
+   },
+   "archived": true,
+   "archive_path": "e6-crypto-1h-annual-data/daily/20261226.json"
   },
   {
    "as_of": "2026-12-27",
@@ -622,5 +625,8 @@
  "research_only": true,
  "accepted": false,
  "shadow_confirmed": false,
- "api_whitelist": false
+ "api_whitelist": false,
+ "retention": "permanent",
+ "archive_repo": "zzzddrsss/json-data",
+ "archive_prefix": "e6-crypto-1h-annual-data"
 }

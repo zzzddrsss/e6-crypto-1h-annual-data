@@ -4,10 +4,10 @@
  "engine": "E6",
  "engine_version": "e6_annual_v1",
  "interval": "1h",
- "as_of": "2026-12-27",
- "last_bar_open_utc": "2026-12-27T22:00:00Z",
- "data_cutoff": "2026-12-27T23:00:00Z",
- "next_update_at": "2026-12-28T00:05:00Z",
+ "as_of": "2026-12-28",
+ "last_bar_open_utc": "2026-12-28T01:00:00Z",
+ "data_cutoff": "2026-12-28T02:00:00Z",
+ "next_update_at": "2026-12-28T03:05:00Z",
  "snapshot_type": "intraday_hourly_refresh",
  "official": false,
  "intraday": true,
@@ -19,10 +19,10 @@
  "model_pack_sha256": "42f8ec8a7f4b18efdcda6bdb398140f82273d8c1ed07382dc774a520ebccd243",
  "n_symbols": 10,
  "n_actions": 0,
- "file": "intraday/snapshots/20261227T2300Z.json",
- "bytes": 129248,
- "sha256": "8ef2599db4eca3b4bd43700a61044bfb54a1f0b7537ceef3496f4571cfbf38f0",
- "published_at": "2026-12-27T23:35:51.716816+00:00",
+ "file": "intraday/snapshots/20261228T0200Z.json",
+ "bytes": 129348,
+ "sha256": "b60f28c66f5f9247c7e0bf5c6d50594cf1ad332a144fd16077b68e805ce05ba6",
+ "published_at": "2026-12-28T02:44:49.825933+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -297,5 +297,11 @@
    ]
   }
  },
+ "dimensions_schema": "crypto_1h_market_v2",
+ "caliber": {
+  "version": "c1",
+  "fingerprint": "f6efc9be99ae83e0"
+ },
+ "pool_reference_snapshot_fp": "9406e0cf39df326ef67305229a32ec794b39d6ccc5ed4f9e2e3d8e33203bc338",
  "mode": "intraday"
 }

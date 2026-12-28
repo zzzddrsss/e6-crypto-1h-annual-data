@@ -20,9 +20,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261227.json",
- "bytes": 130958,
- "sha256": "ab273ea0fe5e6a23e3500732774222a031f5a12669aaeb2feb338eed2551751e",
- "published_at": "2026-12-28T02:43:33.747703+00:00",
+ "bytes": 130735,
+ "sha256": "033db96ccc71c927539e3ab99e91e9b9040c286b0bdc0a06e32ecb889b7cf35e",
+ "published_at": "2026-12-28T07:08:02.304731+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -320,5 +320,5 @@
   "fingerprint": "f6efc9be99ae83e0",
   "version": "c1"
  },
- "pool_reference_snapshot_fp": "66ee3ac0fa4eeda4e0685c28bb6ab13d28e9e742ccc9a604c2c2ba30a7467da4"
+ "pool_reference_snapshot_fp": "951de54c61a46900402adec01def38571c8e6a51b89e1a7e620333f46228b512"
 }

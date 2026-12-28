@@ -5,7 +5,7 @@
  "engine_version": "e6_annual_v1",
  "interval": "1h",
  "latest": "2026-12-27",
- "updated_at": "2026-12-28T02:43:53Z",
+ "updated_at": "2026-12-28T07:08:17Z",
  "days": [
   {
    "as_of": "2026-12-25",
@@ -430,8 +430,8 @@
    "last_bar_open_utc": "2026-12-27T23:00:00Z",
    "next_update_at": "2026-12-29T00:30:00Z",
    "file": "daily/20261227.json",
-   "bytes": 130958,
-   "sha256": "ab273ea0fe5e6a23e3500732774222a031f5a12669aaeb2feb338eed2551751e",
+   "bytes": 130735,
+   "sha256": "033db96ccc71c927539e3ab99e91e9b9040c286b0bdc0a06e32ecb889b7cf35e",
    "spec_id": "fed64e6fb7cb",
    "base_policy_id": "05cd1878",
    "calc_version": 1,
@@ -465,8 +465,8 @@
     "fingerprint": "f6efc9be99ae83e0",
     "version": "c1"
    },
-   "pool_reference_snapshot_fp": "66ee3ac0fa4eeda4e0685c28bb6ab13d28e9e742ccc9a604c2c2ba30a7467da4",
-   "published_at": "2026-12-28T02:43:53Z",
+   "pool_reference_snapshot_fp": "951de54c61a46900402adec01def38571c8e6a51b89e1a7e620333f46228b512",
+   "published_at": "2026-12-28T07:08:17Z",
    "frozen_basis": {
     "schema": "e6_frozen_basis_binding_v1",
     "version": "v1",

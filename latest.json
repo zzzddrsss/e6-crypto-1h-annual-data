@@ -7,7 +7,7 @@
  "as_of": "2026-12-31",
  "last_bar_open_utc": "2026-12-31T23:00:00Z",
  "data_cutoff": "2027-01-01T00:00:00Z",
- "next_update_at": "2027-01-02T01:00:00Z",
+ "next_update_at": "2027-01-02T00:05:00Z",
  "snapshot_type": "official_daily",
  "official": true,
  "intraday": false,
@@ -20,9 +20,9 @@
  "n_symbols": 10,
  "n_actions": 0,
  "file": "daily/20261231.json",
- "bytes": 130712,
- "sha256": "6df6cdc1e72535f1af5d5579701326a9aadde99dba40a0a20f16fcfa140e0e04",
- "published_at": "2027-01-01T07:59:01.668141+00:00",
+ "bytes": 130784,
+ "sha256": "94f645114ee371f72c4762d3e74e36b1a881696d5727087a82b71353bfdca231",
+ "published_at": "2027-01-01T14:42:19.448412+00:00",
  "development_exposed": true,
  "research_only": true,
  "accepted": false,
@@ -320,5 +320,5 @@
   "fingerprint": "f6efc9be99ae83e0",
   "version": "c1"
  },
- "pool_reference_snapshot_fp": "f4d01175642a3106f87be604da6a893be20df804008b4b0cbf41260a45bc9e0f"
+ "pool_reference_snapshot_fp": "1df8a51bdd95eedad9cc6022ad05f89b892ed7b79f7725ccc210f0c45e31ad11"
 }

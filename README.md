@@ -24,7 +24,7 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
   （2026 BALANCED 屏障、δ=0.05/ρ=0.5/κ=2.0、2026 BALANCED 模型包、离场默认固定持有
   到 H∈{4,6} 根收盘/最晚第 6 根；1H 不设固定百分比硬止损）
 - `intraday/latest.json` + `intraday/manifest.json` + `intraday/snapshots/`：**盘中刷新**
-  （每 4 小时 :05 UTC 拉取最新已收盘 1h bar，复用同一冻结基底/模型包，只更新行情与展示，
+  （每小时 :05 UTC 拉取最新已收盘 1h bar，复用同一冻结基底/模型包，只更新行情与展示，
   不重建年度基底，不改正式 `latest.json` / `daily/` / `manifest.json`）
 
 ## 24 小时盲区处理
@@ -32,7 +32,7 @@ E6（加密 1H，`market=crypto_1h`）年度基底与每日/盘中增量的**只
 - 正式发布每日 UTC 00:05（北京时间 08:05，加密日线收盘 00:00 UTC 后 5 分钟）一次（与 E7 同一时间、独立仓库/工作流）：一次补齐上一完整 UTC 日
   全部 24 根 1h bar 并写清 `data_cutoff`（最后已收盘 bar 收盘时间）与 `next_update_at`
   （下一次正式更新时间）。
-- 盘中刷新每 4 小时 :05 UTC 一次：只拉取新增已收盘 1h bar，追加滚动 bar 状态并出一份
+- 盘中刷新每小时 :05 UTC 一次：只拉取新增已收盘 1h bar，追加滚动 bar 状态并出一份
   `intraday/` 快照，界面同时展示正式截止/下次正式更新与盘中截止/下次盘中刷新。
 - 极端情况：漏跑/延迟在 bar 状态允许范围内自动补多根并记录 `backfilled_hours`；
   超过补洞上限或输入缺口显式失败，不伪造；`workflow_dispatch` 可按 `as_of` 手动补跑；
